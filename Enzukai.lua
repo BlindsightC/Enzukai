@@ -769,6 +769,7 @@ local function SpawnEnzukai(sightValue)
 end
 
 local function CreateSettingsGui()
+	--[[
 	local screenGui = Instance.new("ScreenGui")
 	screenGui.Name = "EnzukaiSettings"
 	screenGui.ResetOnSpawn = false
@@ -832,6 +833,9 @@ local function CreateSettingsGui()
 			screenGui:Destroy()
 		end
 	end)
+	]]
+
+	SpawnEnzukai(100)
 end
 
 player.CharacterAdded:Connect(function(newChar)
