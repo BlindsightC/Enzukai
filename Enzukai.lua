@@ -707,6 +707,8 @@ local function SetupHitbox()
 
 					RestoreCamera()
 
+					-- ANNOYING UI, KEEP COMMENTED OUT:
+					--[[
 					local deathGui = Instance.new("ScreenGui")
 					deathGui.Name = "EnzukaiDeathScreen"
 					deathGui.IgnoreGuiInset = true
@@ -719,7 +721,8 @@ local function SetupHitbox()
 					black.BackgroundColor3 = Color3.new(0, 0, 0)
 					black.BackgroundTransparency = 0
 					black.Parent = deathGui
-
+					]]
+							
 					if character and character:FindFirstChildOfClass("Humanoid") then
 						character.Humanoid.Health = 0
 					end
